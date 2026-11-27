@@ -25,27 +25,21 @@ As part of an educational project, the schematic and PCB are made with [KiCad](h
 
 :bulb: All important parameters are stored in the schematic/PCB editors **text variables** (common project variables).
 
-First V2 prototype (8 x 8 cm only) from [AISLER](https://aisler.net) manufacturer :
+First V2 prototype (8 x 8 cm only) :
 
 ![MultiPicoBoxV2_2026-05-22](assets/MultiPicoBoxV2_2026-05-22.png)
 
-Get a unique 10€ coupon code in <ins>your first order</ins> in [AISLER](https://aisler.net) with my referral code : `MakeInEurope-ECYPW` :heart:
+If you want a quick and affordable manufacturer for your next electronic project, get a unique 10€ coupon code in <ins>your first order</ins> in [AISLER](https://aisler.net) with my referral code : `MakeInEurope-ECYPW` :heart:
 
-Some useful plugins for KiCad :
-* AISLER Push for KiCad : https://github.com/aislerhq (with AISLER repository to always get the latest updates)
-* Interactive HTML BOM : https://github.com/openscopeproject/InteractiveHtmlBom
-* Board2Pdf : https://gitlab.com/dennevi/Board2Pdf
-* Solarized Dark Theme : https://github.com/pointhi/kicad-color-schemes
+Big thanks to [AISLER](https://aisler.net) PCB manufacturer :eu:
 
-Many thanks to [@Kochise](https://github.com/kochise) for his help and tips for the PCB :beers:
+Also many thanks to [@Kochise](https://github.com/kochise) for his help and tips for the PCB :beers:
 
 ## 3D Enclosure :
 
 The first enclosure prototype is made with [FreeCad](https://www.freecad.org) version 1.1 ([freecad](freecad/) folder).
 
 ![MultiPicoBoxV2_Encl_WIP_2026-08-24](assets/MultiPicoBoxV2_Encl_WIP_2026-08-24.png)
-
-*Work is progress !*
 
 ## Code :
 
@@ -88,6 +82,6 @@ The BOM and an interactive BOM (HTML version) for components assembly are in the
 
 
 > [!NOTE]
-> Big thanks to the [Adafruit](https://www.adafruit.com) company, to all [Python](https://www.python.org/), [MicroPython](https://micropython.org), [CircuitPython](https://circuitpython.org), [KiCad](https://www.kicad.org), [FreeCad](https://www.freecad.org) and plugins communities. :heart:
+> Big thanks to the [Adafruit](https://www.adafruit.com) company, to all [Python](https://www.python.org/), [MicroPython](https://micropython.org), [CircuitPython](https://circuitpython.org), [FreeCad](https://www.freecad.org), [KiCad](https://www.kicad.org) and plugins communities. :heart:
 
 Happy soldering, coding & have fun ! :partying_face:
